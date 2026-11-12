@@ -10,12 +10,14 @@
 <style>
 .page-head{padding-block:clamp(3rem,7vw,5rem) 0}
 .page-head h1{font-size:clamp(2.6rem,6vw,4.4rem)}
-.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(.7rem,2vw,1.4rem);align-items:end}
+.banner{margin:0 0 clamp(1.4rem,3vw,2.2rem)}
+.banner img{width:100%;aspect-ratio:16/7;object-fit:cover;display:block;border:1px solid var(--gold)}
+.banner figcaption{margin-top:.7rem;text-align:center}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.7rem,2vw,1.4rem);align-items:end}
 .gallery .arch:nth-child(1){aspect-ratio:2/3}
 .gallery .arch:nth-child(2){aspect-ratio:2/3.6}
 .gallery .arch:nth-child(3){aspect-ratio:2/3.2}
-.gallery .arch:nth-child(4){aspect-ratio:2/3.8}
-@media(max-width:640px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery .arch:nth-child(3){display:none}.banner img{aspect-ratio:4/3}}
 .lieux{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(.7rem,2vw,1.4rem);margin-top:2.4rem}
 .lieux figure{margin:0;display:grid;gap:.8rem}
 .lieux .arch{aspect-ratio:2/3}
@@ -46,11 +48,11 @@
 <p>Apolo est un lieu pensé pour ralentir : on y vient pour les chevaux, on y reste pour la lumière, la table et la piscine. Le domaine ouvre progressivement ses portes ; chaque saison apportera de nouvelles expériences.</p>
 </div></section>
 
-<section style="padding-top:clamp(2rem,5vw,3rem)"><div class="wrap">
+<section style="padding-top:clamp(1.5rem,4vw,2.5rem)"><div class="wrap">
+<figure class="banner"><img src="photos/domaine-banniere.jpg" alt="La piscine du domaine au coucher du soleil, entre palmiers et pavage terracotta"><figcaption class="eyebrow">La piscine, à la tombée du jour</figcaption></figure>
 <div class="gallery">
-<div class="arch"><img src="photos/cath-arche-blanc.jpg" alt="Catherine en caftan rouge sur un cheval blanc" style="object-position:50% 45%" loading="lazy"></div>
+<div class="arch"><img src="photos/domaine-jardin-soir.jpg" alt="Le jardin et ses palmiers, au coucher du soleil" style="object-position:50% 50%" loading="lazy"></div>
 <div class="arch"><img src="photos/cavaliere-porche.jpg" alt="Une cavalière sur un cheval blanc devant le porche du domaine" style="object-position:50% 55%" loading="lazy"></div>
-<div class="arch"><img src="photos/blanc-reverence.jpg" alt="Révérence d'un cheval alezan" style="object-position:50% 50%" loading="lazy"></div>
 <div class="arch"><img src="photos/domaine-reflet.jpg" alt="Le domaine se reflète dans la piscine" style="object-position:40% 50%" loading="lazy"></div>
 </div>
 </div></section>
