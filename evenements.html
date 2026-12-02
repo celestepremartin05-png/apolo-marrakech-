@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Événements et Séjours · Apolo</title>
+<title>Location et Événements · Apolo</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500&display=swap">
 <link rel="stylesheet" href="style.css">
@@ -16,6 +16,13 @@
 .facts li{display:flex;gap:.8rem;align-items:baseline}
 .facts li::before{content:"";flex:none;width:7px;height:7px;transform:rotate(45deg) translateY(-2px);border:1px solid var(--gold)}
 @media(min-width:761px){.flip>:first-child{order:2}}
+.banner{margin:0 0 clamp(1.4rem,3vw,2.2rem)}
+.banner img{width:100%;aspect-ratio:16/7;object-fit:cover;display:block;border:1px solid var(--gold)}
+.lieux{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(.7rem,2vw,1.4rem)}
+.lieux figure{margin:0;display:grid;gap:.8rem}
+.lieux .arch{aspect-ratio:2/3}
+.lieux figcaption{text-align:center}
+@media(max-width:640px){.lieux{grid-template-columns:repeat(2,minmax(0,1fr))}.banner img{aspect-ratio:4/3}}
 </style>
 </head>
 <body>
@@ -26,7 +33,7 @@
 <a href="index.html">Accueil</a>
 <a href="domaine.html">Le Domaine</a>
 <a href="experiences.html">Formations &amp; Spectacles</a>
-<a href="evenements.html" aria-current="page">Événements &amp; Séjours</a>
+<a href="evenements.html" aria-current="page">Location &amp; Événements</a>
 <a href="catherine.html">Catherine</a>
 <a href="contact.html">Contact &amp; Calendrier</a>
 </nav>
@@ -35,12 +42,40 @@
 <main>
 <section class="page-head"><div class="wrap intro">
 <div class="eyebrow">Recevoir à Apolo</div>
-<h1>Événements &amp; Séjours</h1>
+<h1>Location &amp; Événements</h1>
 <div class="rule"></div>
-<p class="lead">Un cadre rare pour célébrer, et quelques chambres pour rester.</p>
+<p class="lead">Huit chambres pour séjourner, un domaine entier à privatiser.</p>
 </div></section>
 
-<section id="evenements" class="block"><div class="wrap split">
+<section id="location" class="block"><div class="wrap split">
+<div class="arch"><img src="photos/lieu-vue-piscine.jpg" alt="La piscine et les montagnes, vues depuis la terrasse" style="object-position:50% 45%" loading="lazy"></div>
+<div class="intro">
+<span class="tag open" style="justify-self:start">Sur réservation</span>
+<h2>Louer au domaine</h2>
+<div class="rule"></div>
+<p>Séjournez au calme, entre la piscine, le jardin et les chevaux, à quelques minutes de Marrakech.</p>
+<ul class="facts">
+<li>Huit chambres à louer</li>
+<li>Le domaine entier à privatiser, pour une famille ou un groupe</li>
+<li>Piscine, jardin, cour et pergolas</li>
+<li>Tarifs et disponibilités sur demande</li>
+</ul>
+<div class="actions" style="margin-top:.6rem"><a class="btn" href="contact.html#demande">Demander une location</a></div>
+</div>
+</div></section>
+
+<section class="band" style="padding-top:clamp(2rem,5vw,3.5rem)"><div class="wrap">
+<div class="intro"><div class="eyebrow">Le domaine</div><h2 style="font-size:clamp(2rem,4vw,2.9rem)">Les lieux, pour vous seuls</h2><div class="rule"></div></div>
+<figure class="banner"><img src="photos/domaine-banniere.jpg" alt="La piscine du domaine au coucher du soleil, entre palmiers et pavage terracotta" loading="lazy"></figure>
+<div class="lieux">
+<figure><div class="arch"><img src="photos/lieu-piscine.jpg" alt="La piscine bordée de jarres terracotta et d'oliviers" style="object-position:50% 60%" loading="lazy"></div><figcaption class="eyebrow">La piscine</figcaption></figure>
+<figure><div class="arch"><img src="photos/domaine-jardin-soir.jpg" alt="Le jardin et ses palmiers, au coucher du soleil" loading="lazy"></div><figcaption class="eyebrow">Le jardin</figcaption></figure>
+<figure><div class="arch"><img src="photos/lieu-cour.jpg" alt="La cour, fauteuils bleus et cheval sculpté orange" style="object-position:50% 62%" loading="lazy"></div><figcaption class="eyebrow">La cour</figcaption></figure>
+<figure><div class="arch"><img src="photos/domaine-piscine.jpg" alt="Le domaine : piscine, pergolas et voilages blancs" style="object-position:50% 48%" loading="lazy"></div><figcaption class="eyebrow">Les pergolas</figcaption></figure>
+</div>
+</div></section>
+
+<section id="evenements" class="block"><div class="wrap split flip">
 <div class="arch"><img src="photos/evenement-table.jpg" alt="Des convives attablés dans le jardin, sous les parasols en paille" style="object-position:50% 50%" loading="lazy"></div>
 <div class="intro">
 <span class="tag soon" style="justify-self:start">Prochainement</span>
@@ -51,18 +86,7 @@
 <li>Mariages et cérémonies</li>
 <li>Réceptions et célébrations privées</li>
 </ul>
-<div class="actions" style="margin-top:.6rem"><a class="btn" href="contact.html#demande">Parler de votre projet</a><a class="btn ghost" href="contact.html#calendrier">Voir les dates libres</a></div>
-</div>
-</div></section>
-
-<section id="sejours" class="band block"><div class="wrap split flip">
-<div class="arch"><img src="photos/lieu-vue-piscine.jpg" alt="La piscine et les montagnes, vues depuis la terrasse" style="object-position:50% 45%" loading="lazy"></div>
-<div class="intro">
-<span class="tag soon" style="justify-self:start">Prochainement</span>
-<h2>Séjourner au domaine</h2>
-<div class="rule"></div>
-<p>Quelques chambres permettent de dormir sur place, pour prolonger une formation, un brunch ou une fête.</p>
-<div class="actions" style="margin-top:.6rem"><a class="btn" href="contact.html#calendrier">Voir les disponibilités</a></div>
+<div class="actions" style="margin-top:.6rem"><a class="btn" href="contact.html#demande">Parler de votre projet</a></div>
 </div>
 </div></section>
 </main>
@@ -70,7 +94,7 @@
 <footer class="foot"><div class="wrap">
 <div class="cols">
 <div><h4>Nous trouver</h4><p>À côté de Marrakech<br>Route RP2017, près de la station Afriquia<br><a href="https://www.google.com/maps/search/?api=1&amp;query=31.46699,-7.87174" target="_blank" rel="noopener">Itinéraire Google Maps</a></p></div>
-<div><h4>Nous contacter</h4><p>Téléphone et WhatsApp<br><span style="font-size:1.15rem;letter-spacing:.04em">+212 6 66 10 89 41</span><br><a href="mailto:domaine.apolo@gmail.com">domaine.apolo@gmail.com</a></p></div>
+<div><h4>Nous contacter</h4><p>Téléphone et WhatsApp<br><a href="tel:+212660271895" style="font-size:1.15rem;letter-spacing:.04em;text-decoration:none">+212 6 60 27 18 95</a><br><a href="mailto:domaine.apolo@gmail.com">domaine.apolo@gmail.com</a></p></div>
 <div><h4>Nous suivre</h4><p><a href="https://www.instagram.com/domaine.apolo.marrakech/" target="_blank" rel="noopener">@domaine.apolo.marrakech</a><br>Les dates des formations et brunchs y sont annoncées en premier.</p></div>
 </div>
 <div class="motto">Art · Connexion · Excellence</div>
