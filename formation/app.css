@@ -2,7 +2,7 @@
 :root{
   --ink:#1B1A17; --ivory:#F7F1E6; --ivory-2:#F3EBDD; --card:#FFFFFF; --line:#E6DAC5; --line-2:#C9B79A;
   --muted:#6B5D4C; --body:#4A4034; --terra:#C87342; --terra-btn:#A9572C; --terra-dark:#9E4F26; --terra-soft:#F6E2D3; --terra-light:#EBC1A0;
-  --gold:#B28A45; --gold-light:#D9B26A; --olive:#454737; --danger:#9B2C1F;
+  --gold:#B28A45; --gold-light:#D9B26A; --olive:#5B6340; --danger:#9B2C1F;
   --f-display:'Cormorant Garamond',Georgia,serif; --f-body:'Jost','Helvetica Neue',Arial,sans-serif;
   color-scheme:light;
 }
