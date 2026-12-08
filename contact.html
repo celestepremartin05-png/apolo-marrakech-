@@ -33,6 +33,7 @@
 .day.brunch{background:#B28A45;color:#fff;border-color:#B28A45}
 .day.event{background:#B4632F;color:#fff;border-color:#B4632F}
 .day.room{background:#7F8F86;color:#fff;border-color:#7F8F86}
+.day.retraite{background:#6E4B6B;color:#fff;border-color:#6E4B6B}
 @media(max-width:480px){.day .lbl{display:none}}
 .upcoming{border-left:1px solid var(--line);padding:clamp(1rem,3vw,1.8rem);display:grid;gap:1rem;align-content:start;min-width:0}
 @media(max-width:820px){.upcoming{border-left:0;border-top:1px solid var(--line)}}
@@ -140,11 +141,13 @@ input,select,textarea{font:inherit;font-size:1rem;letter-spacing:normal;text-tra
 </div></footer>
 
 <script>
-/* Dates du domaine. type : stage | brunch | event | room. Dates au format AAAA-MM-JJ. */
+/* Dates du domaine. type : stage | brunch | event | retraite | room. Dates au format AAAA-MM-JJ. */
 var DATES = [
   {type:'stage', start:'2026-11-23', end:'2026-11-26', titre:'Formation & perfectionnement', detail:'4 jours'},
   {type:'stage', start:'2027-01-11', end:'2027-01-14', titre:'Formation & perfectionnement', detail:'4 jours · Complet'},
-  {type:'event', start:'2027-02-22', end:'2027-02-28', titre:'Privatisation du domaine', detail:'Domaine réservé'},
+  {type:'stage', start:'2027-02-17', end:'2027-02-20', titre:'Formation & perfectionnement', detail:'4 jours'},
+  {type:'event', start:'2027-02-23', end:'2027-02-27', titre:'Privatisation du domaine', detail:'Domaine réservé'},
+  {type:'stage', start:'2027-03-17', end:'2027-03-20', titre:'Formation & perfectionnement', detail:'4 jours'},
   {type:'event', start:'2027-04-20', end:'2027-04-25', titre:'Privatisation du domaine', detail:'Domaine réservé'},
   /* Brunchs : une ligne par date. Ajouter les prochains ici quand ils sont fixés. */
   {type:'brunch', start:'2026-11-29', end:'2026-11-29', titre:'Brunch spectacle', detail:'Brunch et spectacle équestre'}
@@ -152,7 +155,7 @@ var DATES = [
 /* Plus tard : coller ici l'adresse « intégrer » de l'agenda Google public du domaine. */
 var AGENDA_GOOGLE = '';
 (function(){
-  var TYPES={stage:{nom:'Formation',c:'#5B6340'},brunch:{nom:'Brunch spectacle',c:'#B28A45'},event:{nom:'Domaine réservé',c:'#B4632F'},room:{nom:'Chambres réservées',c:'#7F8F86'}};
+  var TYPES={stage:{nom:'Formation',c:'#5B6340'},brunch:{nom:'Brunch spectacle',c:'#B28A45'},event:{nom:'Domaine réservé',c:'#B4632F'},room:{nom:'Chambres réservées',c:'#7F8F86'},retraite:{nom:'Retraite',c:'#6E4B6B'}};
   var MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
   function d(s){var p=s.split('-');return new Date(+p[0],+p[1]-1,+p[2]);}
   function key(x){return x.getFullYear()*10000+(x.getMonth()+1)*100+x.getDate();}
